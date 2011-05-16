@@ -1,7 +1,7 @@
 #Índice
-Introdução <\br>
-      Apresentação
-      Requisitos do sistema
+*Introdução
+ *     Apresentação
+  *    Requisitos do sistema
       Instalando o sistema RISO
 RISO no servidor 
       Apresentação
