@@ -9,6 +9,7 @@ RISO no servidor
       Executando 
       Iniciar Servidor 
       Criar imagens 
+
       Atualizar
       Créditos 
       Help 
