@@ -1,4 +1,4 @@
-Código do erro: ?
-Mensagem de erro:
-Solução:
-Eventuais anexos:
+### Código do erro: ?
+### Mensagem de erro:
+### Solução:
+### Eventuais anexos:
