@@ -96,8 +96,76 @@ Quando o processo terminar você terá uma cópia perfeita da maquina de referê
 se de que o instalação da imagem de recuperação, parte que envolve o live-cd, só é necessária na
 primeira vez em que a maquina é clonada. Nas posteriores clonagens será necessário baixar a
 imagens do Linux e do Windows.
+Se ao final do processo de instalação da imagem do Windows e do Linux alguns dos
+sistemas operacionais não estiverem listados no menu do grub2, entre novamente na partição de
+recuperação e execute o comando:
+* update-grub
+isso fará com que todos os sistemas operacionais sejam identificados corretamente.
 
 ##RISOS
+###Apresentação
+Esse é o RISO que fica instalado no computador de referência do qual todos os outros
+computadores do laboratório serão um espelho, portanto, recomendo que esse computador seja
+colocado numa sala separada e inacessível aos usuário do laboratório pois um problema nele será
+repassado a todos os outros computadores do laboratório.
+Executando
+Para executar o RISO para servidor abra o terminal e digite “sudo risos”, um tela sera exibida:
+As opções fornecidas por ela são:
+1. Iniciar servidor;
+2. Criar imagens;
+3. Criar torrents;
+4. Criar live-cd;
+5. Atualizar;
+6. Créditos;
+7. Help.
+Cada uma dessas opções está explicada abaixo.
+###Iniciar servidor
+Nessa opção você ira escolher quais imagens deseja disponibilizar na rede se pretende baixar
+a imagem de ambos os sistemas operacionais deve escolher Windows e Linux se pretende baixar
+apenas uma delas escolha apenas a opção correspondente, para marcar ou desmarcar uma opção na
+checklist use “espaço” quando terminar tecle “ENTER”.
+Você deve ter percebido que a imagem da partição de recuperação onde o RISO está
+instalado não esta disponível, isso é porque diferente das outra imagens ela não é disponibilizada
+através do protocolo torrente mas sim via scp, portanto, não precisa que o servidor seja iniciado
+para ser baixada.
+Para parar o servidor e finalizar a distribuição de imagens na rede digite “CTRL + q”.
+###Criar imagens
+Antes de iniciar o servidor para disponibilizar as imagens na rede precisamos cria-las, essa
+opção nos permitirá fazer isso, as imagens criadas ficaram armazenadas em “/usr/riso/imagens/”
+Use “espaço” para marcar ou desmarcar uma opção. O importante ressaltar aqui é que como
+as imagens do Linux e do Windows ficam armazenadas dentro da partição de recuperação quando
+criar uma imagem da partição de recuperação todas as imagens existentes serão apagadas. Isso
+significa que quando criar uma imagem da partição de recuperação terá que criar as imagens do
+Linux e do Windows novamente. Isso foi feito para deixar a imagem de recuperação com o menor
+tamanho possível.
+###Criar torrents
+Para disponibilizar as imagens é usado o protocolo torrent. Os arquivos torrent são
+automaticamente criados quando uma imagem é criada e esses arquivos contem o endereço IP do
+computador em que as imagens estão armazenadas. Como o endereço IP do computador de
+referencia pode mudar por algum motivo essa função permite que os arquivos torrent sejam criados
+sem a necessidade de criar as imagens novamente.
+Se o endereço IP do computador de referencia for alterado e o arquivo torrent não for
+recriado as maquinas clientes não conseguiram fazer o download da imagem.
+###Criar live-cd
+Essa opção nos permite criar um LIVE-CD do RISO.
+Quando criamos um clone do computador de referencia precisamos formatar seu HD para
+que seu particionamento fique igual ao do computador de referência. Para fazer isso é necessário
+rodar o RISO a partir de algum outro dispositivo que não o HD, por isso usamos esse CD.
+Após executar essa função um arquivo .iso será gerado em “/home/remastersys/riso0.5.iso”.
+Para gravar essa imagem em um CD insira uma mídia virgem no drive de cd e digite:
+* cdrecord -v -fs=16M speed=32 dev=1,0,0 -data /home/remastersys/riso0.5.iso
+o seu dispositivo de dev pode ser outro, para identificar os seu dev corretamente use:
+* cdrecore -scanbus
+###Atualizar
+Essa é a opção que permite atualizar o RISO, quando executá-la uma nova versão do RISO
+será instalada.
+As versões do RISO não são retrocompatíveis portanto quando fizer a atualização do RISOS
+no servidor atualize também o RISO no cliente, o mesmo vale para o caso oposto.
+###Créditos
+Essa opção exibe a seguinte tela:
+Esse é um agradecimento às pessoas que ajudaram a desenvolver o sistema RISO, se algo
+der errado durante a utilização do sistema a culpa é deles.
+
 ##RISO
 
 	
