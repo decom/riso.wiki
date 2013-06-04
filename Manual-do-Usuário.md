@@ -118,7 +118,7 @@ As opções fornecidas por ela são:
 *  Atualizar;
 *  Créditos;
 *  Help.
-Cada uma dessas opções está explicada abaixo.
+
 ###Iniciar servidor
 Nessa opção você ira escolher quais imagens deseja disponibilizar na rede se pretende baixar
 a imagem de ambos os sistemas operacionais deve escolher Windows e Linux se pretende baixar
