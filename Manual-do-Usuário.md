@@ -38,44 +38,44 @@ desejados entretanto essa modificação exigiria conhecimentos avançados em she
 programação, protocolo torrente, sistemas de arquivo e redes, portanto, não será abordada nesse
 documento.
 
-##Requisitos do sistema
+###Requisitos do sistema
 Os requisitos mínimos para a utilização do sistema são:
 • Processador Intel® Pentium® (mínimo de 66 MHz 486DX2) ou similar.
 • Sistema operacional: Ubuntu Server 9.10 ou superior.
 • 16MB de RAM.
 • Placa de rede 100 Mbps.
 
-### Usando o RISO
-#Instalando o sistema RISO
+## Usando o RISO
+###Instalando o sistema RISO
 Aqui começa a diversão. Escolha um computador para ser o nosso computador de referência
 e mãos a obra.
 A primeira coisa a fazer é fazer o particionamento do HD:
-> Uma partição para o Windows.
-> Uma para o Linux.
-> Uma para a Área de Troca(swap).
-> Uma para a partição de recuperação.
+*  Uma partição para o Windows.
+*  Uma para o Linux.
+*  Uma para a Área de Troca(swap).
+*  Uma para a partição de recuperação.
 Com o HD formatado:
-> Instale o Windows de sua preferência na partição do Windows, já testei com Windows XP
+* Instale o Windows de sua preferência na partição do Windows, já testei com Windows XP
 e com o Windows 7.
-> Instale um Linux Desktop na partição do Linux, eu uso o Ubuntu mais vai funcionar com
+* Instale um Linux Desktop na partição do Linux, eu uso o Ubuntu mais vai funcionar com
 qualquer distribuição.
-> Na partição de recuperação instale o Ubuntu Server 9.10 ou superior. Não se preocupe em
+* Na partição de recuperação instale o Ubuntu Server 9.10 ou superior. Não se preocupe em
 arrumar o menu do grub2 agora pois a instalação do riso irá editá-lo.
 Para instalar o sistema baixe o arquivo riso0.5.tar.gz. Ele pode ser baixado da seguinte forma:
-> apt-get git-core
-> git clone http://github.com/decom/RISO
+* apt-get git-core
+* git clone http://github.com/decom/RISO
 Na partição de recuperação onde você instalou o sistema Ubuntu Server entre na pasta e instale o sistema.
-5> cd RISO
-> ./install (certifique-se de estar conectado à internet, se o computador não estiver pegando
+* cd RISO
+* ./install (certifique-se de estar conectado à internet, se o computador não estiver pegando
 ip automaticamente durante o boot coloque um dhclient no rc.local)
 Nas telas, você pode marcar e desmarcar opções com a barra de espaço. Deixe as duas selecionadas e aperte
 <Confirmar>.
 Agora espere até que todas as dependências sejam baixadas e o sistema seja instalado.
 ... isso pode levar alguns minutos ...
 Bom, se tudo deu certo você pode abrir o RISO Cliente com o comando:
-> riso
+* riso
 e o RISO Server com o comando:
-> risos
+* risos
 
 ##RISOS
 ##RISO
