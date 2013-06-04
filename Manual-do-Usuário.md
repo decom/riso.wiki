@@ -111,13 +111,13 @@ repassado a todos os outros computadores do laboratório.
 Executando
 Para executar o RISO para servidor abra o terminal e digite “sudo risos”, um tela sera exibida:
 As opções fornecidas por ela são:
-1. Iniciar servidor;
-1. Criar imagens;
-1.  Criar torrents;
-1.  Criar live-cd;
-1.  Atualizar;
-1. Créditos;
-1.  Help.
+*  Iniciar servidor;
+*  Criar imagens;
+*  Criar torrents;
+*  Criar live-cd;
+*  Atualizar;
+*  Créditos;
+*  Help.
 Cada uma dessas opções está explicada abaixo.
 ###Iniciar servidor
 Nessa opção você ira escolher quais imagens deseja disponibilizar na rede se pretende baixar
