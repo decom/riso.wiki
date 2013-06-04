@@ -39,7 +39,7 @@ programação, protocolo torrente, sistemas de arquivo e redes, portanto, não s
 documento.
 
 ###Requisitos do sistema
-Os requisitos mínimos para a utilização do sistema são:
+Os requisitos mínimos para a utilização do sistema são:`\n`
 • Processador Intel® Pentium® (mínimo de 66 MHz 486DX2) ou similar.
 • Sistema operacional: Ubuntu Server 9.10 ou superior.
 • 16MB de RAM.
