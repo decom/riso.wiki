@@ -40,10 +40,10 @@ documento.
 
 ###Requisitos do sistema
 Os requisitos mínimos para a utilização do sistema são:
-• Processador Intel® Pentium® (mínimo de 66 MHz 486DX2) ou similar.
-• Sistema operacional: Ubuntu Server 9.10 ou superior.
-• 16MB de RAM.
-• Placa de rede 100 Mbps.
+* Processador Intel® Pentium® (mínimo de 66 MHz 486DX2) ou similar.
+* Sistema operacional: Ubuntu Server 9.10 ou superior.
+* 16MB de RAM.
+* Placa de rede 100 Mbps.
 
 ## Usando o RISO
 ###Instalando o sistema RISO
@@ -111,13 +111,13 @@ repassado a todos os outros computadores do laboratório.
 Executando
 Para executar o RISO para servidor abra o terminal e digite “sudo risos”, um tela sera exibida:
 As opções fornecidas por ela são:
-1. 1. Iniciar servidor;
-1. 2. Criar imagens;
-1. 3. Criar torrents;
-1. 4. Criar live-cd;
-1. 5. Atualizar;
-1. 6. Créditos;
-1. 7. Help.
+1. Iniciar servidor;
+1. Criar imagens;
+1.  Criar torrents;
+1.  Criar live-cd;
+1.  Atualizar;
+1. Créditos;
+1.  Help.
 Cada uma dessas opções está explicada abaixo.
 ###Iniciar servidor
 Nessa opção você ira escolher quais imagens deseja disponibilizar na rede se pretende baixar
