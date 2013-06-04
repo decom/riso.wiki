@@ -45,8 +45,8 @@ Os requisitos mínimos para a utilização do sistema são:
 • 16MB de RAM.
 • Placa de rede 100 Mbps.
 
-##Usando o RISO
- ##Instalando o sistema RISO
+### Usando o RISO
+#Instalando o sistema RISO
 Aqui começa a diversão. Escolha um computador para ser o nosso computador de referência
 e mãos a obra.
 A primeira coisa a fazer é fazer o particionamento do HD:
