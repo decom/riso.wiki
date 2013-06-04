@@ -77,6 +77,26 @@ Bom, se tudo deu certo você pode abrir o RISO Cliente com o comando:
 e o RISO Server com o comando:
 * risos
 
+###Criando os clone
+Se tiver algum problema com alguma dos passos abaixo de uma olhada na descrição
+detalhada das funções no tópico correspondente.
+Para começar a criar clones da maquina que acabamos de fazer precisamos criar um LIVE-
+CD do RISO. Para fazer isso execute a função 4. Criar LIVE-CD do RISOS e siga os passos até que
+tenha um LIVE-CD do RISO em mãos.
+Depois de criar o LIVE-CD você precisa criar as imagens dos sistemas operacionais
+existentes na maquina de referência. Para isso use a função criar imagens no risos e selecione todas
+6as imagens.
+Aqui começamos a usar o maquina que sera o nosso clone.
+De boot pelo LIVE-CD e execute a função 3. baixar imagem de recuperação. Quando o
+processo terminar, remova o CD e de boot pelo HD.
+Antes de baixar e instalar a imagem do Windows e do Linux precisamos iniciar o servidor
+com a função 1. Iniciar servidor do risos no computador de referência.
+Volte ao computador que sera o clone e execute a função 2. Baixar e instalar imagens.
+Quando o processo terminar você terá uma cópia perfeita da maquina de referência. Lembre-
+se de que o instalação da imagem de recuperação, parte que envolve o live-cd, só é necessária na
+primeira vez em que a maquina é clonada. Nas posteriores clonagens será necessário baixar a
+imagens do Linux e do Windows.
+
 ##RISOS
 ##RISO
 
