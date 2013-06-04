@@ -77,7 +77,7 @@ Bom, se tudo deu certo você pode abrir o RISO Cliente com o comando:
 e o RISO Server com o comando:
 * risos
 
-###Criando os clone
+###Criando os clones
 Se tiver algum problema com alguma dos passos abaixo de uma olhada na descrição
 detalhada das funções no tópico correspondente.
 Para começar a criar clones da maquina que acabamos de fazer precisamos criar um LIVE-
@@ -194,7 +194,6 @@ As opções fornecidas por ela são:
 * Configurações;
 * Créditos;
 * Help.
-Cada uma dessas opções está explicada abaixo.
 
 ###Instalar imagens já existentes
 A cada vez que o RISO baixa imagens do computador de referência ele as armazena em
